@@ -1,0 +1,210 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif
+}
+
+.container {
+    width: 1121px;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 25px;
+    color: #25468A;
+    font-weight: 700;
+
+}
+
+header {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: #53AFDD;
+}
+
+.nav-links li {
+    list-style: none;
+}
+
+header a {
+    text-decoration: none;
+    transition: all 0.4s linear;
+
+}
+
+.nav-links li:hover a {
+    color: azure;
+
+}
+
+.nav-links li button {
+    padding: 9px 18px;
+    border: none;
+    border-radius: 50px;
+
+}
+.hero{
+    background-color: #53AFDD;
+    padding-bottom: 70px;
+    padding-top: 70px;
+}
+
+.hero-asos {
+    display: flex;
+}
+
+.yoz h1 {
+    font-size: 92px;
+    font-weight: 700;
+
+}
+
+.yoz h3 {
+    font-size: 32px;
+    font-weight: 400;
+    margin-top: 6px;
+
+}
+
+.yoz p {
+    font-size: 20px;
+    font-weight: 400;
+    margin-top: 42px;
+}
+
+.yoz button {
+    margin-top: 24px;
+    padding: 15px 52px;
+    background-color: yellow;
+    border-radius: 50px;
+    border: none;
+}
+
+.yoz {
+    color: #25468A;
+}
+.convert-link{
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+}
+.convert-link h1{
+    width: 352px;
+    height: 189px;
+    font-size: 22px;
+    text-align: center;
+    background-color: #1391CE;
+    padding: 46px 69px;
+    border-radius: 8px;
+}
+.convert{
+    padding-bottom: 200px;
+    padding-top: 200px;
+}
+.hh1{
+    text-align: center;
+     color: #1391CE;
+     font-size: 36px;
+     font-weight: 300;
+}
+.hero-links{
+    margin-top: 96px;
+   
+}
+.hero-link-n1{
+    display: flex;
+    gap: 112px;
+}
+.hero-link-n1 div p{
+    font-size: 18px;
+    margin-top: 32px;
+}
+.hero-link-n1 div h1{
+    margin-top: 16px;
+    font-size: 32px;
+    font-weight: 700;
+    color: #1391CE;
+
+}
+.hero-link-n1 div h3{
+    font-size: 16px;
+    font-weight: 400;
+}
+.hero-link-n2{
+    display: flex;
+    gap: 96px;
+    margin-top: 128px;
+
+}
+.hero-link-n2 div img{
+ margin-top: 24px;
+ color: black;
+
+}
+.hero-link-n2 div p{
+    font-size: 18px;
+    font-weight: 400;
+    margin-top: 32px;
+    color: #4F4F4F;
+}
+.hero-link-n2 div h1{
+    font-size: 32px;
+    font-weight: 700;
+    margin-top: 16px;
+    color: #1391CE;
+}
+.hero-link-n2 div h3{
+    font-size: 16px;
+    font-weight: 400;
+    color: #25468A;
+}
+.hero-link-n3{
+    display: flex;
+    gap: 112px;
+    margin-top: 128px;
+}
+.ptichka{
+    display: flex;
+    gap: 5px;
+    margin-top: 8px;
+}
+.salom{
+    margin-top: 32px;
+}
+.hero-link-n3 div h1{
+    font-size: 32px;
+    font-weight: 700;
+    margin-top: 16px;
+    color: #1391CE;
+
+}
+.hero-link-n3 div h3{
+    font-size:16px ;
+    font-weight:400 ;
+    color: #25468A;
+}
+footer{
+    padding-top: 70px;
+    padding-bottom: 70px;
+    text-align: center;
+    background-color: #1391CE;
+    font-size: 30px;
+    color: white;
+}
